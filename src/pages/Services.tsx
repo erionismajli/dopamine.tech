@@ -39,8 +39,8 @@ export function Services() {
   ];
 
   const technologies = [
-    'React', 'Node.js', 'Python', 'TypeScript', 'AWS', 'Docker',
-    'PostgreSQL', 'MongoDB', 'GraphQL', 'Next.js', 'TailwindCSS', 'Kubernetes'
+    '.NET CORE','ASP.NET', 'Node.js', 'React', 'TypeScript', 'AWS', 'SQL Server',
+    'PostgreSQL', 'MongoDB', 'Next.js', 'TailwindCSS', 'Kubernetes'
   ];
 
   return (
